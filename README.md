@@ -7,6 +7,8 @@ with no processor or operating system. It runs on a Xilinx Spartan-6 FPGA and dr
 - **Tools:** Xilinx ISE Design Suite (Project Navigator)
 - **Output:** 640x480 @ 60 Hz VGA, 8-bit colour (3 bits red, 3 bits green, 2 bits blue)
 
+The full lab report (design, simulation, implementation results) is in [`docs/breakout-lab-report.docx`](docs/breakout-lab-report.docx).
+
 ## How the game works
 - A 5x10 wall of coloured bricks (five rows, red to teal), a cyan paddle at the bottom and a white ball
 - Move the paddle left and right with two push buttons, a third button resets the game
